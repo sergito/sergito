@@ -43,7 +43,11 @@ Desarrollo sitios y tiendas a medida con WordPress y WooCommerce desde Santa Ros
 </tr>
 </table>
 
-El código de estos proyectos pertenece a cada cliente, por eso no está publicado acá.
+## Código
+
+**[capypress](https://github.com/sergito/capypress)**: el theme a medida de mi sitio, con escenas en WebGL2 y asistente propio, sin librerías.
+
+El código de los proyectos de arriba pertenece a cada cliente, por eso no está publicado acá.
 
 ## Contacto
 
