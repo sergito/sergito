@@ -2,9 +2,9 @@
 
 # Hola, soy Sergio Moreyra
 
-Desarrollo sitios y tiendas a medida con WordPress y WooCommerce desde Santa Rosa, Corrientes, al lado de los Esteros del Iberá. Llevo más de 15 años con WordPress y trabajo en forma remota como [Capypress](https://capypress.com.ar), con clientes de Argentina, España, México y Brasil.
+Desarrollo sitios, tiendas y puntos de venta a medida con PHP, WordPress y WooCommerce desde Santa Rosa, Corrientes, al lado de los Esteros del Iberá. Llevo más de 15 años con WordPress y trabajo en forma remota como [Capypress](https://capypress.com.ar), con clientes de Argentina, España, México y Brasil.
 
-**Trabajo con** PHP, JavaScript, WordPress, WooCommerce, ACF PRO, Mercado Pago, Bootstrap, WebGL e integraciones por API.
+**Trabajo con** PHP, JavaScript, Vue, MySQL, SQLite, WordPress, WooCommerce, ACF PRO, Mercado Pago, Bootstrap, WebGL e integraciones por API.
 
 ## Proyectos
 
@@ -42,6 +42,38 @@ Desarrollo sitios y tiendas a medida con WordPress y WooCommerce desde Santa Ros
 </td>
 </tr>
 </table>
+
+### Sistemas y puntos de venta
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://capypress.com.ar/proyecto/capypos-punto-de-venta-woocommerce/"><img src="img/capypos.jpg" alt="Panel de CapyPOS"></a>
+<h3>CapyPOS</h3>
+<p>Sistema de caja, stock y precios para el local, conectado por API con la tienda WooCommerce.</p>
+<p><sub>PHP · Vue · MySQL · API REST de WooCommerce</sub></p>
+<p><a href="https://capypress.com.ar/proyecto/capypos-punto-de-venta-woocommerce/">Ver el caso</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://capypress.com.ar/proyecto/ferreteria-montiel-sistema-de-gestion/"><img src="img/ferreteria-montiel.jpg" alt="Pantalla de venta de Ferretería Montiel"></a>
+<h3>Ferretería Montiel</h3>
+<p>Punto de venta web con caja, stock y un lector de facturas de proveedores con inteligencia artificial.</p>
+<p><sub>PHP · SQLite · Alpine.js · Tailwind CSS · API de Claude</sub></p>
+<p><a href="https://capypress.com.ar/proyecto/ferreteria-montiel-sistema-de-gestion/">Ver el caso</a> · <a href="https://ferreteriamontiel.com.ar">Visitar el sitio</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://capypress.com.ar/proyecto/pensa-un-deseo-sistema-libreria/"><img src="img/pensa-un-deseo.jpg" alt="Pantalla de venta de Pensá un Deseo"></a>
+<h3>Pensá un Deseo</h3>
+<p>Sistema de gestión y punto de venta para una librería y juguetería que también imprime cuadernillos escolares.</p>
+<p><sub>PHP · SQLite · Alpine.js · Bootstrap · Python</sub></p>
+<p><a href="https://capypress.com.ar/proyecto/pensa-un-deseo-sistema-libreria/">Ver el caso</a> · <a href="https://pensaundeseo.com.ar">Visitar el sitio</a></p>
+</td>
+</tr>
+</table>
+
+Las capturas de los sistemas usan productos, clientes e importes de muestra.
 
 ## Código
 
